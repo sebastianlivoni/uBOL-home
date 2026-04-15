@@ -14,7 +14,7 @@ enum ExtensionStatus {
 #endif
 
 struct ContentView: View {
-    private let extensionBundleIdentifier = "net.raymondhill.uBlock-Origin-Lite.Extension"
+    private let extensionBundleIdentifier = "\(Bundle.main.bundleIdentifier ?? "").Extension"
 
     @State private var status: ExtensionStatus = .unknown
     @State private var error: String?

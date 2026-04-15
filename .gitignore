@@ -8,3 +8,5 @@ node_modules/
 
 .DS_Store
 xcuserdata/
+
+uBOL-home/dist/safari/xcode/Config/Developer.xcconfig

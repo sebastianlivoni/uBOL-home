@@ -1,0 +1,10 @@
+//
+//  Developer.xcconfig
+//  uBlock Origin Lite
+//
+//  Created by Sebastian Livoni on 15/04/2026.
+//
+
+DEVELOPMENT_TEAM = <TEAM ID>
+
+APP_ID = <APP_ID>
